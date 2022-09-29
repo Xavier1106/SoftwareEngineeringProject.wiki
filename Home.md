@@ -27,4 +27,4 @@
 6. 填充开支/收入金
 
 ## 思维导图
-![思维导图](https://github.com/Xavier1106/SoftwareEngineeringProject/tree/main/Docs/Images/mindmap.png "mindmap.png")
+<img width="446" alt="mindmap" src="https://user-images.githubusercontent.com/110914870/192987755-91bd6c61-5538-4557-b3fb-991f96f47b90.png">
